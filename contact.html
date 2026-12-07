@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Foodies Organic Platform</title>
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥗</text></svg>">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Bootstrap 5.3 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <!-- Custom CSS Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive-style.css">
+</head>
+<body>
+
+    <!-- ===================================================================
+         1. HEADER & NAVBAR SECTION
+    ==================================================================== -->
+    <header class="header_wrapper">
+        <nav class="navbar navbar-expand-lg navigation-wrap scroll-on">
+            <div class="container">
+                <a class="navbar-brand" href="indexx.html">
+                    <i class="fa-solid fa-leaf"></i> Food<span>ies</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+                    aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="indexx.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="product.html">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallery.html">Gallery</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="contact.html">Contact Us</a>
+                        </li>
+                    </ul>
+                    <div class="nav-actions ms-lg-4">
+                        <button class="cart-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas"
+                            aria-controls="cartOffcanvas" title="View Cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span class="badge cart-count-badge" style="display: none;">0</span>
+                        </button>
+                        <a href="product.html" class="main-btn">
+                            <i class="fa-solid fa-bag-shopping"></i> Order Online
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===================================================================
+         2. SUBPAGE BANNER / BREADCRUMB
+    ==================================================================== -->
+    <section class="subpage-banner" style="background: linear-gradient(rgba(0,0,0,0.72), rgba(0,0,0,0.72)), url('images/subpage-banner-bg.jpg') center/cover no-repeat;">
+        <div class="container">
+            <h1>Get In Touch With Us</h1>
+            <div class="breadcrumb-nav">
+                <a href="index.html">Home</a>
+                <i class="fa-solid fa-angle-right text-muted"></i>
+                <span>Contact Us</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================
+         3. CONTACT INFO CARDS
+    ==================================================================== -->
+    <section class="contact-section section-padding">
+        <div class="container">
+            <div class="section-title">
+                <span class="sub-title">We'd Love To Hear From You</span>
+                <h2>Connect With The Foodies Team</h2>
+                <p>Have an inquiry about our farm partners, special dietary catering, or custom corporate subscription boxes? Reach out anytime.</p>
+            </div>
+
+            <div class="row g-4 mb-5">
+                <!-- Card 1: Address -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="contact-card">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <h5>Our Headquarters</h5>
+                        <p class="text-muted">742 Evergreen Terrace, Organic Valley, CA 90210, USA</p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Phone -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="contact-card">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <h5>Call Us Directly</h5>
+                        <p class="text-muted mb-1"><a href="tel:+18004567890" class="text-dark fw-semibold">+1 (800) 456-7890</a></p>
+                        <small class="text-muted">Toll-free 24/7</small>
+                    </div>
+                </div>
+
+                <!-- Card 3: Email -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="contact-card">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <h5>Email Support</h5>
+                        <p class="text-muted mb-1"><a href="mailto:support@foodies-organic.com" class="text-dark fw-semibold">support@foodies.com</a></p>
+                        <small class="text-muted">Avg response &lt; 2 hrs</small>
+                    </div>
+                </div>
+
+                <!-- Card 4: Hours -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="contact-card">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <h5>Kitchen & Delivery Hours</h5>
+                        <p class="text-muted mb-1">Monday - Sunday</p>
+                        <small class="text-muted fw-semibold">7:00 AM - 10:00 PM</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form Section -->
+            <div class="row justify-content-center">
+                <!-- Form Column -->
+                <div class="col-lg-8 col-md-10">
+                    <div class="contact-form-card">
+                        <h3 class="mb-2">Send Us A Direct Message</h3>
+                        <p class="text-muted mb-4">Fill out the form below and our kitchen manager will respond within 2 hours.</p>
+
+                        <div id="formAlert" class="alert alert-success d-none" role="alert"></div>
+
+                        <form id="contactForm" class="contact-form needs-validation" novalidate>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="userName" class="form-label">Full Name *</label>
+                                    <input type="text" class="form-control" id="userName" placeholder="e.g. John Doe" required>
+                                    <div class="invalid-feedback">Please enter your full name.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="userEmail" class="form-label">Email Address *</label>
+                                    <input type="email" class="form-control" id="userEmail" placeholder="e.g. john@example.com" required>
+                                    <div class="invalid-feedback">Please provide a valid email address.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="userPhone" class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-control" id="userPhone" placeholder="e.g. +1 (555) 000-1234">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="userSubject" class="form-label">Inquiry Topic *</label>
+                                    <select class="form-control form-select" id="userSubject" required>
+                                        <option value="" selected disabled>Select an inquiry...</option>
+                                        <option value="catering">Event & Catering Request</option>
+                                        <option value="order">Online Order Status</option>
+                                        <option value="farm">Grower / Farm Partnership</option>
+                                        <option value="feedback">General Feedback</option>
+                                    </select>
+                                    <div class="invalid-feedback">Please select an inquiry topic.</div>
+                                </div>
+                                <div class="col-12">
+                                    <label for="userMessage" class="form-label">Your Message *</label>
+                                    <textarea class="form-control" id="userMessage" rows="5" placeholder="Tell us how we can help you..." required></textarea>
+                                    <div class="invalid-feedback">Please write your message.</div>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="main-btn w-100 py-3">
+                                        <i class="fa-solid fa-paper-plane me-2"></i> Send Inquiry Message
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================
+         4. FREQUENTLY ASKED QUESTIONS (FAQ) ACCORDION
+    ==================================================================== -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="section-title">
+                <span class="sub-title">Common Questions</span>
+                <h2>Frequently Asked Questions</h2>
+                <p>Everything you need to know about our organic certification, farm deliveries, and eco-packaging.</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion accordion-flush bg-white rounded-4 shadow-sm p-4" id="faqAccordion">
+                        <div class="accordion-item border-bottom py-2">
+                            <h2 class="accordion-header" id="faqHeadingOne">
+                                <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseOne" aria-expanded="false" aria-controls="faqCollapseOne">
+                                    Are all of your ingredients 100% certified organic?
+                                </button>
+                            </h2>
+                            <div id="faqCollapseOne" class="accordion-collapse collapse" aria-labelledby="faqHeadingOne" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Yes! 100% of our fresh produce, grains, and dairy partners are independently audited and certified USDA Organic and California Certified Organic Farmers (CCOF). We strictly forbid synthetic pesticides, chemical sprays, and genetically modified organisms.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border-bottom py-2">
+                            <h2 class="accordion-header" id="faqHeadingTwo">
+                                <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseTwo" aria-expanded="false" aria-controls="faqCollapseTwo">
+                                    How fast is online food delivery?
+                                </button>
+                            </h2>
+                            <div id="faqCollapseTwo" class="accordion-collapse collapse" aria-labelledby="faqHeadingTwo" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Our express thermal delivery vehicles bring your freshly cooked meals directly to your door in an average of 30 to 45 minutes from when the order is placed. Subscription box deliveries arrive every Tuesday and Friday morning.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border-bottom py-2">
+                            <h2 class="accordion-header" id="faqHeadingThree">
+                                <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseThree" aria-expanded="false" aria-controls="faqCollapseThree">
+                                    Is your food packaging environmentally friendly?
+                                </button>
+                            </h2>
+                            <div id="faqCollapseThree" class="accordion-collapse collapse" aria-labelledby="faqHeadingThree" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Absolutely. Every box, bowl, lid, and cutlery set we use is made from unbleached sugarcane bagasse and plant-derived PLA. They decompose naturally in municipal composting facilities within 90 days.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item py-2">
+                            <h2 class="accordion-header" id="faqHeadingFour">
+                                <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseFour" aria-expanded="false" aria-controls="faqCollapseFour">
+                                    Do you cater for gluten-free and vegan dietary requirements?
+                                </button>
+                            </h2>
+                            <div id="faqCollapseFour" class="accordion-collapse collapse" aria-labelledby="faqHeadingFour" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Yes! Over 60% of our menu is inherently vegan or plant-forward, and we have dedicated gluten-free preparation stations to prevent cross-contamination. Simply filter for gluten-free or plant-based on our Products page.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================
+         5. FOOTER SECTION
+    ==================================================================== -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-about">
+                        <a href="index.html" class="footer-brand">
+                            <i class="fa-solid fa-leaf"></i> Food<span>ies</span>
+                        </a>
+                        <p>We are a dedicated collective of organic agriculturists and master chefs committed to delivering nourishing, pesticide-free culinary goodness to every doorstep.</p>
+                        <div class="footer-social-links">
+                            <a href="#" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" title="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-widget">
+                        <h5>Explore</h5>
+                        <ul class="footer-links">
+                            <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+                            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="product.html"><i class="fa-solid fa-chevron-right"></i> Food Catalog</a></li>
+                            <li><a href="gallery.html"><i class="fa-solid fa-chevron-right"></i> Gallery</a></li>
+                            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <h5>Categories</h5>
+                        <ul class="footer-links">
+                            <li><a href="product.html"><i class="fa-solid fa-chevron-right"></i> Organic Salads & Bowls</a></li>
+                            <li><a href="product.html"><i class="fa-solid fa-chevron-right"></i> Cold-Pressed Juices</a></li>
+                            <li><a href="product.html"><i class="fa-solid fa-chevron-right"></i> Ancient Grain Bakery</a></li>
+                            <li><a href="product.html"><i class="fa-solid fa-chevron-right"></i> Vegan & Plant-Based Meals</a></li>
+                            <li><a href="product.html"><i class="fa-solid fa-chevron-right"></i> Farm-Fresh Dairy & Eggs</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <h5>Visit Or Call</h5>
+                        <ul class="footer-contact-info">
+                            <li>
+                                <i class="fa-solid fa-location-dot"></i>
+                                <span>742 Evergreen Terrace, Organic Valley, CA 90210</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-phone"></i>
+                                <span>+1 (800) 456-7890</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-envelope"></i>
+                                <span>support@foodies-organic.com</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-clock"></i>
+                                <span>Mon - Sun: 7:00 AM - 10:00 PM</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 <strong>Foodies</strong>. All Rights Reserved. Built with Bootstrap 5 & JavaScript (Based on CODE4EDUCATION Tutorial Series).</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Offcanvas Cart Drawer -->
+    <div class="offcanvas offcanvas-end offcanvas-cart" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+        <div class="offcanvas-header border-bottom">
+            <h5 class="offcanvas-title" id="cartOffcanvasLabel">
+                <i class="fa-solid fa-cart-shopping text-primary me-2"></i> Your Shopping Cart
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div id="cartItemsList"></div>
+        </div>
+        <div class="offcanvas-footer p-3 border-top bg-light">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="fw-semibold">Estimated Subtotal:</span>
+                <span class="fs-5 fw-bold text-primary" id="cartSubtotal">$0.00</span>
+            </div>
+            <a href="contact.html" class="main-btn w-100 text-center">
+                Proceed To Checkout <i class="fa-solid fa-arrow-right ms-2"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container position-fixed bottom-0 start-0 p-3" style="z-index: 1090;">
+        <div id="cartToast" class="toast align-items-center text-bg-dark border-0" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body"></div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll To Top Button -->
+    <button class="scroll-top-btn" id="scrollTopBtn" title="Back to top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- Bootstrap 5.3 Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom Main JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>

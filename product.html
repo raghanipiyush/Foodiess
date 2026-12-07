@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organic Products & Menu - Foodies</title>
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥗</text></svg>">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Bootstrap 5.3 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <!-- Custom CSS Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- ===================================================================
+         1. HEADER & NAVBAR SECTION
+    ==================================================================== -->
+    <header class="header_wrapper">
+        <nav class="navbar navbar-expand-lg navigation-wrap scroll-on">
+            <div class="container">
+                <a class="navbar-brand" href="indexx.html">
+                    <i class="fa-solid fa-leaf"></i> Food<span>ies</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+                    aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="indexx.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="product.html">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallery.html">Gallery</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact Us</a>
+                        </li>
+                    </ul>
+                    <div class="nav-actions ms-lg-4">
+                        <button class="cart-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas"
+                            aria-controls="cartOffcanvas" title="View Cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span class="badge cart-count-badge" style="display: none;">0</span>
+                        </button>
+                        <a href="product.html" class="main-btn">
+                            <i class="fa-solid fa-bag-shopping"></i> Order Online
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===================================================================
+         2. SUBPAGE BANNER / BREADCRUMB
+    ==================================================================== -->
+    <section class="subpage-banner" style="background: linear-gradient(rgba(0,0,0,0.72), rgba(0,0,0,0.72)), url('images/hero-dish.jpg') center/cover no-repeat;">
+        <div class="container">
+            <h1>Our Organic Catalog</h1>
+            <div class="breadcrumb-nav">
+                <a href="index.html">Home</a>
+                <i class="fa-solid fa-angle-right text-muted"></i>
+                <span>Products</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================
+         3. PRODUCT CATALOG WITH FILTERS
+    ==================================================================== -->
+    <section class="product-section section-padding">
+        <div class="container">
+            <div class="section-title">
+                <span class="sub-title">100% Certified Harvest</span>
+                <h2>Delicious, Wholesome & Farm-Fresh</h2>
+                <p>Filter by food category and order directly. All meals prepared freshly with zero artificial preservatives.</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Items</button>
+                <button class="filter-btn" data-filter="salads">Salads & Bowls</button>
+                <button class="filter-btn" data-filter="smoothies">Smoothies & Drinks</button>
+                <button class="filter-btn" data-filter="bakery">Artisan Bakery</button>
+                <button class="filter-btn" data-filter="meals">Gourmet Entrées</button>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="row g-4" id="productGrid">
+                <!-- 1. Salad -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="salads">
+                    <div class="product-card">
+                        <div class="product-img-wrap">
+                            <span class="product-badge">Organic</span>
+                            <img src="images/product-salad.jpg" alt="Rainbow Avocado Salad">
+                            <div class="product-actions">
+                                <button class="product-action-btn gallery-zoom-trigger" 
+                                    data-img-src="images/product-salad.jpg"
+                                    data-title="Rainbow Avocado Superfood Salad"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <span class="product-category">Salads & Bowls</span>
+                            <h4 class="product-title">Rainbow Avocado Salad</h4>
+                            <div class="product-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                                <span>(4.9)</span>
+                            </div>
+                            <p class="text-muted small">Organic baby spinach, ripe Hass avocados, cherry tomatoes, and lemon vinaigrette.</p>
+                            <div class="product-price-box">
+                                <span class="current-price">$12.50</span>
+                                <span class="old-price">$15.00</span>
+                            </div>
+                            <button class="main-btn add-cart-btn" data-title="Rainbow Avocado Salad" data-price="12.50" data-img="images/product-salad.jpg">
+                                <i class="fa-solid fa-cart-plus me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Smoothie -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="smoothies">
+                    <div class="product-card">
+                        <div class="product-img-wrap">
+                            <span class="product-badge sale">Best Seller</span>
+                            <img src="images/product-juice.jpg" alt="Wild Berry Smoothie">
+                            <div class="product-actions">
+                                <button class="product-action-btn gallery-zoom-trigger" 
+                                    data-img-src="images/product-juice.jpg"
+                                    data-title="Wild Blueberry & Acai Smoothie"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <span class="product-category">Smoothies & Drinks</span>
+                            <h4 class="product-title">Wild Berry Acai Smoothie</h4>
+                            <div class="product-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span>(5.0)</span>
+                            </div>
+                            <p class="text-muted small">Blend of wild organic berries, almond milk, raw chia seeds, and Madagascar vanilla.</p>
+                            <div class="product-price-box">
+                                <span class="current-price">$8.95</span>
+                                <span class="old-price">$10.50</span>
+                            </div>
+                            <button class="main-btn add-cart-btn" data-title="Wild Berry Acai Smoothie" data-price="8.95" data-img="images/product-juice.jpg">
+                                <i class="fa-solid fa-cart-plus me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Bakery -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="bakery">
+                    <div class="product-card">
+                        <div class="product-img-wrap">
+                            <span class="product-badge">Artisan</span>
+                            <img src="images/product-bread.jpg" alt="Stoneground Sourdough Loaf">
+                            <div class="product-actions">
+                                <button class="product-action-btn gallery-zoom-trigger" 
+                                    data-img-src="images/product-bread.jpg"
+                                    data-title="Artisan Stoneground Sourdough Loaf"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <span class="product-category">Artisan Bakery</span>
+                            <h4 class="product-title">Stoneground Sourdough</h4>
+                            <div class="product-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                                <span>(4.8)</span>
+                            </div>
+                            <p class="text-muted small">Naturally fermented 48 hours with heritage ancient grains and crunchy sea salt crust.</p>
+                            <div class="product-price-box">
+                                <span class="current-price">$6.50</span>
+                                <span class="old-price">$7.75</span>
+                            </div>
+                            <button class="main-btn add-cart-btn" data-title="Stoneground Sourdough" data-price="6.50" data-img="images/product-bread.jpg">
+                                <i class="fa-solid fa-cart-plus me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Quinoa Harvest Bowl -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="salads">
+                    <div class="product-card">
+                        <div class="product-img-wrap">
+                            <span class="product-badge">Gluten Free</span>
+                            <img src="images/Colourful Quinoa Harvest Bowl.png" alt="Mediterranean Quinoa Bowl">
+                            <div class="product-actions">
+                                <button class="product-action-btn gallery-zoom-trigger" 
+                                    data-img-src="images/Colourful Quinoa Harvest Bowl.png"
+                                    data-title="Mediterranean Quinoa Bowl"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <span class="product-category">Salads & Bowls</span>
+                            <h4 class="product-title">Quinoa Harvest Bowl</h4>
+                            <div class="product-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span>(4.9)</span>
+                            </div>
+                            <p class="text-muted small">Royal white quinoa, roasted chickpeas, bell peppers, Kalamata olives, and tahini drizzle.</p>
+                            <div class="product-price-box">
+                                <span class="current-price">$13.90</span>
+                                <span class="old-price">$16.00</span>
+                            </div>
+                            <button class="main-btn add-cart-btn" data-title="Quinoa Harvest Bowl" data-price="13.90" data-img="images/Colourful Quinoa Harvest Bowl.png">
+                                <i class="fa-solid fa-cart-plus me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Green Goddess Juice -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="smoothies">
+                    <div class="product-card">
+                        <div class="product-img-wrap">
+                            <span class="product-badge">Detox</span>
+                            <img src="images/product-fruits.jpg" alt="Green Detox Glow Juice">
+                            <div class="product-actions">
+                                <button class="product-action-btn gallery-zoom-trigger" 
+                                    data-img-src="images/product-fruits.jpg"
+                                    data-title="Green Detox Glow Juice"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <span class="product-category">Smoothies & Drinks</span>
+                            <h4 class="product-title">Green Goddess Juice</h4>
+                            <div class="product-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span>(5.0)</span>
+                            </div>
+                            <p class="text-muted small">Cold-pressed Tuscan kale, organic celery, crisp Granny Smith apples, and ginger root.</p>
+                            <div class="product-price-box">
+                                <span class="current-price">$7.50</span>
+                                <span class="old-price">$9.00</span>
+                            </div>
+                            <button class="main-btn add-cart-btn" data-title="Green Goddess Juice" data-price="7.50" data-img="images/product-fruits.jpg">
+                                <i class="fa-solid fa-cart-plus me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. French Croissant -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="bakery">
+                    <div class="product-card">
+                        <div class="product-img-wrap">
+                            <span class="product-badge sale">Fresh</span>
+                            <img src="images/product-pastry.jpg" alt="Artisan Butter Croissants">
+                            <div class="product-actions">
+                                <button class="product-action-btn gallery-zoom-trigger" 
+                                    data-img-src="images/product-pastry.jpg"
+                                    data-title="Golden French Butter Croissants"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <span class="product-category">Artisan Bakery</span>
+                            <h4 class="product-title">Golden Butter Croissant</h4>
+                            <div class="product-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                                <span>(4.8)</span>
+                            </div>
+                            <p class="text-muted small">Classic French lamination with grass-fed European cultured butter. Flaky and melt-in-mouth.</p>
+                            <div class="product-price-box">
+                                <span class="current-price">$4.75</span>
+                                <span class="old-price">$5.50</span>
+                            </div>
+                            <button class="main-btn add-cart-btn" data-title="Golden Butter Croissant" data-price="4.75" data-img="images/product-pastry.jpg">
+                                <i class="fa-solid fa-cart-plus me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7. Gourmet Meal: Wild Truffle Pasta -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="meals">
+                    <div class="product-card">
+                        <div class="product-img-wrap">
+                            <span class="product-badge">Chef Choice</span>
+                            <img src="images/product-pasta.jpg" alt="Truffle Wild Mushroom Pasta">
+                            <div class="product-actions">
+                                <button class="product-action-btn gallery-zoom-trigger" 
+                                    data-img-src="images/product-pasta.jpg"
+                                    data-title="Truffle Wild Mushroom Handmade Pasta"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <span class="product-category">Gourmet Entrées</span>
+                            <h4 class="product-title">Wild Truffle Pasta</h4>
+                            <div class="product-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span>(5.0)</span>
+                            </div>
+                            <p class="text-muted small">Handmade durum wheat fettuccine, foraged chanterelles, black truffle cream, and fresh parsley.</p>
+                            <div class="product-price-box">
+                                <span class="current-price">$18.50</span>
+                                <span class="old-price">$22.00</span>
+                            </div>
+                            <button class="main-btn add-cart-btn" data-title="Wild Truffle Pasta" data-price="18.50" data-img="images/product-pasta.jpg">
+                                <i class="fa-solid fa-cart-plus me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 8. Gourmet Meal: Grilled Portobello Burger -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="meals">
+                    <div class="product-card">
+                        <div class="product-img-wrap">
+                            <span class="product-badge">Plant-Based</span>
+                            <img src="images/product-burger.jpg" alt="Artisan Portobello Burger">
+                            <div class="product-actions">
+                                <button class="product-action-btn gallery-zoom-trigger" 
+                                    data-img-src="images/product-burger.jpg"
+                                    data-title="Grilled Herb Portobello Burger"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <span class="product-category">Gourmet Entrées</span>
+                            <h4 class="product-title">Portobello Truffle Burger</h4>
+                            <div class="product-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                                <span>(4.9)</span>
+                            </div>
+                            <p class="text-muted small">Char-grilled balsamic portobello cap, caramelised onions, vegan cheddar, and house relish on brioche.</p>
+                            <div class="product-price-box">
+                                <span class="current-price">$15.00</span>
+                                <span class="old-price">$17.50</span>
+                            </div>
+                            <button class="main-btn add-cart-btn" data-title="Portobello Truffle Burger" data-price="15.00" data-img="images/product-burger.jpg">
+                                <i class="fa-solid fa-cart-plus me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 9. Smoothie: Dragon Fruit Tropical Elixir -->
+                <div class="col-lg-4 col-md-6 product-item" data-category="smoothies">
+                    <div class="product-card">
+                        <div class="product-img-wrap">
+                            <span class="product-badge">Exotic</span>
+                            <img src="images/product-smoothie.jpg" alt="Dragon Fruit Smoothie">
+                            <div class="product-actions">
+                                <button class="product-action-btn gallery-zoom-trigger" 
+                                    data-img-src="images/product-smoothie.jpg"
+                                    data-title="Pink Pitaya Dragonfruit Elixir"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <span class="product-category">Smoothies & Drinks</span>
+                            <h4 class="product-title">Pitaya Tropical Elixir</h4>
+                            <div class="product-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span>(5.0)</span>
+                            </div>
+                            <p class="text-muted small">Pink dragon fruit, fresh mango puree, organic coconut water, and a touch of lime zest.</p>
+                            <div class="product-price-box">
+                                <span class="current-price">$9.25</span>
+                                <span class="old-price">$11.00</span>
+                            </div>
+                            <button class="main-btn add-cart-btn" data-title="Pitaya Tropical Elixir" data-price="9.25" data-img="images/product-smoothie.jpg">
+                                <i class="fa-solid fa-cart-plus me-1"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================
+         4. PROMOTIONAL DISCOUNT BANNER
+    ==================================================================== -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="p-5 rounded-4 text-white shadow-lg" style="background: linear-gradient(135deg, #111111 0%, #2b2b2b 100%);">
+                <div class="row align-items-center">
+                    <div class="col-lg-8 mb-4 mb-lg-0">
+                        <span class="badge bg-warning text-dark px-3 py-2 rounded-pill fw-bold mb-3">Limited Seasonal Promotion</span>
+                        <h2 class="text-white mb-2">Claim 30% Off Your First Weekly Organic Subscription Box!</h2>
+                        <p class="text-white-50 mb-0">Use promo code <strong class="text-warning">FOODIES30</strong> at checkout. Includes seasonal heirloom fruits, crisp salad greens, and artisanal bread.</p>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <a href="contact.html" class="main-btn btn-lg">
+                            Claim Offer Today <i class="fa-solid fa-gift ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================
+         5. FOOTER SECTION
+    ==================================================================== -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-about">
+                        <a href="index.html" class="footer-brand">
+                            <i class="fa-solid fa-leaf"></i> Food<span>ies</span>
+                        </a>
+                        <p>We are a dedicated collective of organic agriculturists and master chefs committed to delivering nourishing, pesticide-free culinary goodness to every doorstep.</p>
+                        <div class="footer-social-links">
+                            <a href="#" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" title="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-widget">
+                        <h5>Explore</h5>
+                        <ul class="footer-links">
+                            <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+                            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="product.html"><i class="fa-solid fa-chevron-right"></i> Food Catalog</a></li>
+                            <li><a href="gallery.html"><i class="fa-solid fa-chevron-right"></i> Gallery</a></li>
+                            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <h5>Categories</h5>
+                        <ul class="footer-links">
+                            <li><a href="product.html"><i class="fa-solid fa-chevron-right"></i> Organic Salads & Bowls</a></li>
+                            <li><a href="product.html"><i class="fa-solid fa-chevron-right"></i> Cold-Pressed Juices</a></li>
+                            <li><a href="product.html"><i class="fa-solid fa-chevron-right"></i> Ancient Grain Bakery</a></li>
+                            <li><a href="product.html"><i class="fa-solid fa-chevron-right"></i> Vegan & Plant-Based Meals</a></li>
+                            <li><a href="product.html"><i class="fa-solid fa-chevron-right"></i> Farm-Fresh Dairy & Eggs</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <h5>Visit Or Call</h5>
+                        <ul class="footer-contact-info">
+                            <li>
+                                <i class="fa-solid fa-location-dot"></i>
+                                <span>742 Evergreen Terrace, Organic Valley, CA 90210</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-phone"></i>
+                                <span>+1 (800) 456-7890</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-envelope"></i>
+                                <span>support@foodies-organic.com</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-clock"></i>
+                                <span>Mon - Sun: 7:00 AM - 10:00 PM</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 <strong>Foodies</strong>. All Rights Reserved. Built with Bootstrap 5 & JavaScript (Based on CODE4EDUCATION Tutorial Series).</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Offcanvas Cart Drawer -->
+    <div class="offcanvas offcanvas-end offcanvas-cart" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+        <div class="offcanvas-header border-bottom">
+            <h5 class="offcanvas-title" id="cartOffcanvasLabel">
+                <i class="fa-solid fa-cart-shopping text-primary me-2"></i> Your Shopping Cart
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div id="cartItemsList"></div>
+        </div>
+        <div class="offcanvas-footer p-3 border-top bg-light">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="fw-semibold">Estimated Subtotal:</span>
+                <span class="fs-5 fw-bold text-primary" id="cartSubtotal">$0.00</span>
+            </div>
+            <a href="contact.html" class="main-btn w-100 text-center">
+                Proceed To Checkout <i class="fa-solid fa-arrow-right ms-2"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div class="modal fade lightbox-modal" id="lightboxModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <div class="text-center w-100">
+                        <img src="" alt="Food Preview" id="lightboxImg" class="img-fluid mb-2">
+                        <h6 id="lightboxCaption" class="text-white mt-2"></h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container position-fixed bottom-0 start-0 p-3" style="z-index: 1090;">
+        <div id="cartToast" class="toast align-items-center text-bg-dark border-0" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body"></div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll To Top Button -->
+    <button class="scroll-top-btn" id="scrollTopBtn" title="Back to top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- Bootstrap 5.3 Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom Main JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
