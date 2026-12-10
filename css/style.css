@@ -79,6 +79,11 @@ ul { list-style: none; margin: 0; padding: 0; }
 }
 .outline-btn { background-color: transparent; border-color: var(--white); color: var(--white) !important; }
 .outline-btn:hover { background-color: var(--white); color: var(--primary-color) !important; transform: translateY(-3px); }
+.outline-btn.outline-btn-dark { border-color: var(--text-color); color: var(--text-color) !important; }
+.outline-btn.outline-btn-dark:hover {
+    background-color: var(--primary-color); border-color: var(--primary-color);
+    color: var(--white) !important;
+}
 
 /* --- 4. Navigation Bar --- */
 .navigation-wrap {
