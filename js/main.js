@@ -193,6 +193,7 @@ if (scrollTopBtn) {
                 runCounters();
             }
         });
+        
     }
 
     // 8. Contact Form Simulation

@@ -8,6 +8,7 @@
     .hero-img-wrap .hero-main-img { max-height: 420px; }
 }
 
+
 /* Large screens / Tablets Landscape (max-width: 991px) */
 @media (max-width: 991px) {
     .section-padding { padding: 4rem 0; }
